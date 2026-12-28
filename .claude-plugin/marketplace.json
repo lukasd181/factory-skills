@@ -1,0 +1,16 @@
+{
+  "name": "lukasd181",
+  "owner": {
+    "name": "lukasd181",
+    "url": "https://github.com/lukasd181"
+  },
+  "description": "Skills for lukasd181's software factory.",
+  "plugins": [
+    {
+      "name": "factory-skills",
+      "source": "./",
+      "version": "0.1.0",
+      "description": "Matt Pocock's engineering skills, plus skills and a command guard for breaking, proving and shipping a change."
+    }
+  ]
+}
